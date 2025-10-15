@@ -38,19 +38,19 @@ const Contacts = () => {
     {
       icon: <Phone className="contact-info-icon" />,
       title: "Phone",
-      details: ["+1-200-156-2548", "+1-200-156-2549"],
+      details: ["+263 784714309", "+263 774947792"],
       description: "Available Monday - Friday, 9 AM - 5 PM"
     },
     {
       icon: <Mail className="contact-info-icon" />,
       title: "Email",
-      details: ["info@able.org", "support@able.org"],
+      details: ["ablebility2025@gmail.com", "support@ablebility2025"],
       description: "We respond within 24 hours"
     },
     {
       icon: <MapPin className="contact-info-icon" />,
       title: "Address",
-      details: ["123 Education Street", "Harare, Zimbabwe"],
+      details: ["P.O. Box 8", "Harare, Zimbabwe"],
       description: "Visit us during business hours"
     },
     {
@@ -64,32 +64,32 @@ const Contacts = () => {
   const departments = [
     {
       name: "General Inquiries",
-      email: "info@able.org",
+      email: "info@ablebility2025.org",
       description: "For general questions about ABLE and our programs"
     },
     {
       name: "Program Support",
-      email: "programs@able.org",
+      email: "programs@ablebility2025.org",
       description: "For questions about our educational programs and services"
     },
     {
       name: "Technical Support",
-      email: "tech@able.org",
+      email: "tech@ablebility2025.org",
       description: "For technical assistance with our platform and tools"
     },
     {
       name: "Partnership Opportunities",
-      email: "partnerships@able.org",
+      email: "partnerships@ablebility2025.org",
       description: "For collaboration and partnership inquiries"
     },
     {
       name: "Media & Press",
-      email: "media@able.org",
+      email: "media@ablebility2025.org",
       description: "For media inquiries and press-related questions"
     },
     {
       name: "Donations & Fundraising",
-      email: "donations@able.org",
+      email: "donations@ablebility2025.org",
       description: "For donation inquiries and fundraising opportunities"
     }
   ];
@@ -140,8 +140,7 @@ const Contacts = () => {
                 {/* Contact Form */}
                 <div className="contact-form-container">
                   <div className="section-header">
-                    <span className="section-badge">Get In Touch</span>
-                    <h2 className="section-title">Send Us a Message</h2>
+                    <span className="section-badge">Get In Touch</span>                    <h2 className="section-title">Send Us a Message</h2>
                     <p className="section-description">
                       Fill out the form below and we'll get back to you as soon as possible
                     </p>

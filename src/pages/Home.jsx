@@ -111,12 +111,17 @@ const Header = () => {
           <div className="header-top-content">
             <div className="contact-info">
               <div className="contact-item">
-                <Phone className="contact-icon" />
-                <span>+1-200-156-2548</span>
+                  <MapPin className="contact-icon" />
+                  <span>P.O. Box 8, Harare, Zimbabwe</span>
+              </div>
+              <div className="contact-item">
+                <Phone
+                 className="contact-icon" />
+                <span>+263 784714309</span>
               </div>
               <div className="contact-item">
                 <Mail className="contact-icon" />
-                <span>info@able.org</span>
+                <span>ablebility2025@gmail.com</span>
               </div>
             </div>
             <div className="social-icons">
@@ -556,7 +561,7 @@ const TestimonialsSection = () => {
     },
     {
       id: 2,
-      name: 'Michael Chen',
+      name: 'Michael Chenge',
       role: 'Special Education Teacher',
       image: 'https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg',
       content: 'As an educator, I\'ve seen firsthand how ABLE breaks down barriers. The platform\'s comprehensive approach makes inclusive education truly accessible for all children.',
@@ -564,7 +569,7 @@ const TestimonialsSection = () => {
     },
     {
       id: 3,
-      name: 'Emily Rodriguez',
+      name: 'Emily Rodzamhi',
       role: 'Parent & Advocate',
       image: 'https://images.pexels.com/photos/1181519/pexels-photo-1181519.jpeg',
       content: 'The support system ABLE provides goes beyond just technology. It\'s a community that understands the unique challenges families face and offers real solutions.',
@@ -684,15 +689,16 @@ const Footer = () => {
               <div className="contact-list">
                 <div className="contact-item">
                   <Phone className="contact-icon" />
-                  <span>+1-200-156-2548</span>
+
+                  <span>+263 784714309</span>
                 </div>
                 <div className="contact-item">
                   <Mail className="contact-icon" />
-                  <span>info@able.org</span>
+                  <span>ablebility2025@gmail.com</span>
                 </div>
                 <div className="contact-item">
                   <MapPin className="contact-icon" />
-                  <span>123 Education Street, Harare, Zimbabwe</span>
+                  <span>P.O. Box 8, Harare, Zimbabwe</span>
                 </div>
               </div>
             </div>
@@ -701,12 +707,12 @@ const Footer = () => {
             <div className="footer-column">
               <h3 className="footer-heading">Quick Links</h3>
               <ul className="footer-links">
-                <li><a href="#about">About ABLE</a></li>
-                <li><a href="#causes">Our Programs</a></li>
-                <li><a href="#testimonials">Success Stories</a></li>
-                <li><a href="#newsletter">Get Involved</a></li>
-                <li><a href="#about">Resources</a></li>
-                <li><a href="#newsletter">Contact Us</a></li>
+                <li><Link to="/about">About ABLE</Link></li>
+                <li><Link to="/causes">Our Programs</Link></li>
+                <li><Link to="/">Success Stories</Link></li>
+                <li><Link to="/donate">Get Involved</Link></li>
+                <li><Link to="/pages">Resources</Link></li>
+                <li><Link to="/contacts">Contact Us</Link></li>
               </ul>
             </div>
 
@@ -734,7 +740,7 @@ const Footer = () => {
         <div className="container">
           <div className="footer-bottom-content">
             <div className="copyright">
-              © 2024 Advancing Beyond Limits in Education (ABLE). All rights reserved.
+              © 2025 Advancing Beyond Limits in Education (ABLE). All rights reserved.
             </div>
             <div className="footer-social">
               <Twitter className="social-icon" />
@@ -831,7 +837,6 @@ const ScrollButton = () => {
   );
 };
 
-// Main Home Component
 const Home = () => {
   return (
     <ThemeProvider>
